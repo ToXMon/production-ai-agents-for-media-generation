@@ -1,19 +1,27 @@
 # Homework 1: Sana storybook illustration on a Nebius Endpoint
 
-A children's storybook scene: a curly-haired toddler girl and a small fluffy red monster chase giant soap bubbles through a sunny garden, with a puppy and a duckling.
+A children's storybook scene: a curly-haired toddler girl blowing soap bubbles in a sunny meadow, with a yellow duckling beside her.
 
-![Generated image](bubbles-garden.png)
+![Final image](bubbles-duckling.png)
 
-Prompt, seed 7, 1024x1024, 20 steps:
+Final image prompt (seed 11, 1024x1024, 20 steps):
 
-> A children's storybook illustration of a curly-haired toddler girl and a small fluffy red monster laughing as they chase giant shimmering soap bubbles in a sunny garden, with a fluffy puppy and a yellow duckling, soft watercolor, warm colors, no text
+> Children's picture book illustration, gouache and soft pencil. A smiling toddler girl with curly hair blowing soap bubbles in a sunny meadow, one fluffy yellow duckling standing beside her, large clear bubbles floating above. Simple centered composition, two characters only, gentle pastel colors, cream paper texture, no text, no signature, no watermark
+
+## How I got this image
+
+My first prompt (a girl, a fluffy red monster, a puppy and a duckling, seed 7) came out with deformed animals, a mangled hand and a fake signature in the corner: see `timing-run-seed7.png`. I ran all 10 timing runs on that prompt. Because the seed was fixed, all 10 images were byte-identical.
+
+I then restarted the endpoint and generated 8 more images (2 simpler prompts x 4 seeds, `hw1_regen.py`). The changes: two characters instead of four, concrete media (gouache and pencil), hands kept simple, and "no signature, no watermark" in the prompt. I picked the best one by eye. A second candidate had a faint signature, so I dropped it.
+
+**The timings below come from the first prompt (seed 7). The final image comes from the second run and was not timed.**
 
 ## Setup
 
 - Model: Sana 1.6B (`Efficient-Large-Model/Sana_1600M_1024px_diffusers`)
 - Run: Nebius Serverless Endpoint from the cookbook Sana template, called from my laptop
 - GPU: L40S, preemptible, eu-north1 (`gpu-l40s-a`, `1gpu-8vcpu-32gb`)
-- Generated 10 times with the same prompt, seed and settings. All 10 PNGs came out byte-identical (`asset-000` and `asset-009` have the same MD5).
+- Timing run: 10 generations with the same prompt, seed 7 and settings. All 10 PNGs were byte-identical.
 
 ## Measurements
 
@@ -38,5 +46,6 @@ For comparison, fal.ai sells Sana at [$0.001 per megapixel](https://fal.ai/model
 
 ## Files
 
-- `hw1_run.py`: the script that waited for the endpoint, generated 10 images and timed each call
+- `hw1_run.py`: waited for the endpoint, generated 10 images and timed each call
+- `hw1_regen.py`: generated the 8 candidate images for the final pick
 - `metrics.json`: the raw timings
