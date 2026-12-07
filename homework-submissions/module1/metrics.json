@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-07T22:25:09.695142+00:00",
+  "running_at": "2026-12-07T22:27:27+00:00",
+  "ready_at": "2026-12-07T22:55:18.673158+00:00",
+  "startup_s": 137.304858,
+  "ready_wait_s": 49.1,
+  "latency_s": [
+    6.059441499994136,
+    3.6005716669897083,
+    2.9359658749890514,
+    3.897380250011338,
+    3.835535041987896,
+    3.1509799159830436,
+    2.9015770829864778,
+    3.1973222499946132,
+    37.4193564169982,
+    30.762549125007354
+  ],
+  "median_latency_s": 3.718053354488802,
+  "size": "1024x1024",
+  "seed": 7,
+  "prompt": "A children's storybook illustration of a curly-haired toddler girl and a small fluffy red monster laughing as they chase giant shimmering soap bubbles in a sunny garden, with a fluffy puppy and a yellow duckling, soft watercolor, warm colors, no text"
+}
