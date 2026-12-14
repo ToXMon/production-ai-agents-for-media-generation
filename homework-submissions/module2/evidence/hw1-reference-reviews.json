@@ -1,0 +1,20 @@
+[
+  {
+    "image": "asset-000.png",
+    "judge_model": "zai-org/GLM-5.3-Flash",
+    "verdict": "RETRY",
+    "problems": [
+      "Extra animal: a red dog is prominently featured on the left side of the meadow, which violates 'no extra characters or animals'.",
+      "Possible second bird: besides the duckling in the center, there is another yellow duck/chick-like bird on the lower right; the brief calls for exactly one fluffy yellow duckling.",
+      "Signature: there is handwritten signature-style text in the bottom-right corner, which violates 'no readable text, signatures, watermarks, or logos'."
+    ],
+    "fix": "Regenerate with a stricter prompt: \"one curly-haired toddler playing with soap bubbles with exactly one fluffy yellow duckling in a sunny meadow, gouache and soft pencil children's illustration\". Add explicit negatives/exclusions: \"no dog, no other animals or characters, only one bird, no signature, no artist mark, no watermark, no text, no logos\"."
+  },
+  {
+    "image": "FINAL-bubbles-duckling.png",
+    "judge_model": "zai-org/GLM-5.3-Flash",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "No changes needed. The image shows one curly-haired toddler reaching toward floating soap bubbles and one fluffy yellow duckling in a grassy meadow, matching the required gouache/soft-pencil storybook style. There are no extra characters or animals, no readable text, signatures, watermarks, or logos. The toddler's hands and feet are anatomically consistent (one hand raised near a bubble, one resting at her side, two bare feet), and the duckling has a normal pair of feet and wings with no extra limbs."
+  }
+]

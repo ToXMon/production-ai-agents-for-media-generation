@@ -1,0 +1,11 @@
+{
+  "image": "out/quickstart/qwen_20261214-142836_yqu.png",
+  "prompt": "A gentle children's picture-book illustration in gouache and soft pencil, set in a sunny meadow with wildflowers. One curly-haired toddler kneeling in the grass, joyfully blowing soap bubbles through a bubble wand, delighted smile, anatomically correct hands with five fingers each. One single fluffy yellow duckling standing nearby, looking up at the floating bubbles, normal anatomy with two legs and two feet. Many shimmering iridescent soap bubbles drifting through the warm air. Soft pastel palette, warm golden sunlight, storybook charm, whimsical hand-painted texture. Exactly one child and exactly one duckling, no other people or animals, no text, no signature, no watermark, no logo.",
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "verdict": "RETRY",
+  "problems": [
+    "Two ducklings are shown (one small duckling sitting in the grass and one much larger duck/duckling standing behind it), but the brief requires exactly ONE fluffy yellow duckling. The second bird counts as an extra animal, which is on the 'Must not show' list.",
+    "The larger standing duck is oversized relative to the 'duckling' description, reinforcing that it is an extra, incorrectly scaled animal."
+  ],
+  "fix": "Regenerate the scene with exactly ONE duckling: remove the larger second duck/duckling entirely, leaving only the small fluffy yellow duckling sitting in the grass facing the toddler. Add negative/explicit wording to the prompt such as \"exactly one duckling, no second duck, no additional animals or birds.\" Keep the single curly-haired toddler, the soap bubbles, and the sunny meadow unchanged."
+}

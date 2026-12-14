@@ -1,0 +1,6 @@
+TOOL CALL: start_endpoint({"model": "sana"})
+TOOL CALL: generate_image({"prompt": "Whimsical children's-book illustration of a shiny red bicycle with a large festive bow tied on its handlebars, parked on a lush green lawn on a bright sunny morning, colorful birthday balloons tied to a wooden fence behind it, soft warm golden sunlight, painterly storybook style with gentle textures and cheerful colors, no people, no faces, no text, no logos"})
+TOOL CALL: stop_endpoint({"model": "sana"})
+Endpoint status: STOPPED (also checked independently).
+Agent tool calls: 3
+Output: images/q1-bicycle.png (verified PNG, 832 × 480)

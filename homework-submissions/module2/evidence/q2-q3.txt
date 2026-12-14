@@ -1,0 +1,7 @@
+TOOL CALL: generate_keyframe_options (6 prompts)
+ModelRetry: received 6 prompts; Jobs created so far: 0
+TOOL CALL: generate_keyframe_options (4 prompts)
+One Job submitted and independently confirmed COMPLETED.
+Job seconds (notebook timer): 216.81
+len(options): 4
+Cost per image (course formula): 216.81 / 3600 × 2.07 / 4 = $0.031166

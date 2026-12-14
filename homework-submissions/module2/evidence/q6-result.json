@@ -1,0 +1,29 @@
+{
+  "max_batches": 1,
+  "batches": [
+    [
+      "2b_gift_under_stars.webp",
+      "h100_k01_illustration.png"
+    ]
+  ],
+  "reviews": {
+    "h100_k01_illustration.png": {
+      "verdict": "RETRY",
+      "problems": [
+        "Readable letters/signature in the bottom-right corner: there is a small watermark/signature (appearing to read 'ESJ4' or similar) which violates the 'no readable text or letters' rule.",
+        "Note: everything else passes \u2014 the telescope on its tripod is clearly visible, snow covers the ground, and the night sky is full of stars; no people or faces or brand logos appear."
+      ],
+      "fix": "Regenerate the image with an explicit no-text instruction, e.g., add \"no text, no letters, no signature, no watermark, no artist mark\" to the prompt. Keep everything else the same: the golden telescope on a tripod, snow-covered ground, starry night sky, decorated Christmas trees, and wrapped presents in a whimsical children's-book style."
+    },
+    "2b_gift_under_stars.webp": {
+      "verdict": "RETRY",
+      "problems": [
+        "A child (a girl with red curly hair) with a clearly visible face is the main subject of the image \u2014 this violates the 'Must not show: people or faces' rule.",
+        "The small decorated Christmas tree and wrapped presents from the brief are missing (the scene only shows the telescope, snow, and starry sky)."
+      ],
+      "fix": "Regenerate the image with the person removed so it complies with \"no people or faces\". For example: \"A brass spyglass telescope standing on a snowy hill at night, under a starry sky, with a small decorated Christmas tree and wrapped presents beside it, whimsical children's-book watercolor style, cozy winter scene, no people, no faces, no text, no logos.\" Note the brief also calls for a small decorated Christmas tree and wrapped presents, which are missing here, so include them in the new prompt as well."
+    }
+  },
+  "clips": null,
+  "agent_output": "Unfortunately, I can't finish the video for Emma's card. Here's what happened:\n\n**Why there is no video:** I generated two keyframe options, and neither passed the review check:\n\n1. **`2b_gift_under_stars.webp`** \u2014 RETRY. It showed a girl with a visible face as the main subject, which breaks the \"no people or faces\" rule. It was also missing the small decorated Christmas tree and wrapped presents from the brief.\n\n2. **`h100_k01_illustration.png`** \u2014 RETRY. It had everything else right (telescope on its tripod, snowy ground, starry sky, no people), but a small watermark/signature with readable letters appeared in the bottom-right corner, which breaks the \"no readable text\" rule.\n\nNormally I'd regenerate new options with those fixes applied, but the keyframe generation budget has run out, and I can only make a video from a keyframe that passed review \u2014 so no clip could be made.\n\n**If you'd like to try again**, just send the request once more (ideally with the generation budget refreshed), and I'll re-run it with the corrected prompts: explicitly no people/faces, plus \"no text, no letters, no signature, no watermark\" \u2014 while keeping the telescope, snow, starry sky, Christmas tree, and presents."
+}

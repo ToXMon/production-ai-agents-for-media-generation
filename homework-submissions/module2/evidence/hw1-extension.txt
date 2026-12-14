@@ -1,0 +1,8 @@
+TOOL CALL: start_endpoint
+TOOL CALL: generate_image
+TOOL CALL: stop_endpoint
+Endpoint status: STOPPED (also checked independently).
+Saved one new image.
+Judge verdict: RETRY
+Two ducklings are shown (one small duckling sitting in the grass and one much larger duck/duckling standing behind it), but the brief requires exactly ONE fluffy yellow duckling. The second bird counts as an extra animal, which is on the 'Must not show' list.
+The larger standing duck is oversized relative to the 'duckling' description, reinforcing that it is an extra, incorrectly scaled animal.

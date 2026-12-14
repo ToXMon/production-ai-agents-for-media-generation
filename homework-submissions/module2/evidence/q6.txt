@@ -1,0 +1,9 @@
+TOOL CALL: generate_keyframe_options
+TOOL CALL: review_image (2b_gift_under_stars.webp)
+TOOL CALL: review_image (h100_k01_illustration.png)
+TOOL CALL: generate_keyframe_options
+Batch limit reached: 1/1
+h100_k01_illustration.png: RETRY
+2b_gift_under_stars.webp: RETRY
+len(card.reviews): 2
+card.clips: None

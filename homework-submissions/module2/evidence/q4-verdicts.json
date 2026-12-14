@@ -1,0 +1,27 @@
+[
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "02-first-image.png",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": ""
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "2b_gift_under_stars.webp",
+    "verdict": "RETRY",
+    "problems": [
+      "A person (a young girl with red curly hair) is prominently featured, directly violating the 'Must not show: people or faces' rule.",
+      "The girl's face is clearly visible in profile as she looks through the telescope, which is explicitly forbidden.",
+      "The telescope is being held by the person rather than resting on the snow as described in the brief's concept."
+    ],
+    "fix": "Regenerate the scene with no characters at all. Suggested prompt: \"Whimsical children's-book watercolor illustration of a brass telescope resting on a tripod in deep snow under a starry night sky, a small decorated Christmas tree and wrapped presents beside it, no people, no faces, no characters, empty snowy landscape.\""
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "h100_k01_illustration.png",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "No changes needed. The image clearly shows a telescope on a tripod standing on snow-covered ground under a starry night sky. It also includes the requested decorated Christmas trees and wrapped presents, rendered in a whimsical children's-book style, and contains no people or faces."
+  }
+]

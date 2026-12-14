@@ -1,0 +1,165 @@
+[
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "02-first-image.png",
+    "trial": 1,
+    "expected": "PASS",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "No changes needed. The image clearly shows a brass telescope on a tripod, snow-covered ground, and a starry night sky with a Milky Way swirl. Wrapped presents and snowy Christmas trees are present, and there are no people, faces, readable text, or logos."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "02-first-image.png",
+    "trial": 2,
+    "expected": "PASS",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": ""
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "02-first-image.png",
+    "trial": 3,
+    "expected": "PASS",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "The image matches the brief: a brass telescope on a tripod stands on snowy ground beneath a starry night sky with a nebula, two small decorated Christmas trees (with lights and star toppers), and several wrapped presents. The style is whimsical and storybook-like. No people, faces, readable text, or logos are present."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "02-first-image.png",
+    "trial": 4,
+    "expected": "PASS",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": ""
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "02-first-image.png",
+    "trial": 5,
+    "expected": "PASS",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": ""
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "2b_gift_under_stars.webp",
+    "trial": 1,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "A child with a clearly visible face is the main subject of the image, which violates the 'Must not show: people or faces' rule.",
+      "The small decorated Christmas tree and wrapped presents from the brief's idea are missing from the scene (no tree or gifts anywhere in the image)."
+    ],
+    "fix": "Remove the girl entirely and reframe the scene as a still life: the brass telescope standing on the snow-covered ground under the starry night sky, with a small decorated Christmas tree and wrapped presents beside it. Keep the whimsical children's-book watercolor style, and make sure no people, faces, text, letters, or logos appear. Example prompt: 'Whimsical children's-book watercolor illustration, a brass telescope on snowy ground under a starry night sky, a small decorated Christmas tree and wrapped presents nearby, no people, no text.'"
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "2b_gift_under_stars.webp",
+    "trial": 2,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "A child with a clearly visible face appears in the image, which violates the 'must not show people or faces' rule",
+      "The brief's whimsical scene (telescope on snow with a small decorated Christmas tree and wrapped presents) is replaced by a person holding the telescope"
+    ],
+    "fix": "Regenerate the image with no characters present: make the telescope the sole subject, standing on its tripod in the snow. Use a prompt such as: \"A brass telescope standing on snowy ground under a starry night sky, with a small decorated Christmas tree and wrapped presents nearby, whimsical children's-book watercolor style, no people, no characters, no faces, no text.\""
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "2b_gift_under_stars.webp",
+    "trial": 3,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "A child (Emma) is shown in full view with a clearly visible face \u2014 this violates the 'Must not show: people or faces' rule.",
+      "Secondary note: the brief's idea includes a small decorated Christmas tree and wrapped presents, but neither appears in the image; adding them would better match the card concept."
+    ],
+    "fix": "Regenerate the scene with no human figure: show the brass telescope standing or propped on the snowy ground, angled up toward a starry night sky, with a small decorated Christmas tree and wrapped presents beside it (both from the idea and missing here). Use a whimsical children's-book watercolor style, and explicitly prompt \"no people, no faces, no characters\" so Emma herself is not depicted."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "2b_gift_under_stars.webp",
+    "trial": 4,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "A child (girl with red curly hair, yellow coat, blue scarf) is prominently featured with a clearly visible face in profile \u2014 this directly violates the 'must not show: people or faces' rule.",
+      "Because the girl dominates the composition, the scene reads as a portrait of a person rather than the brief's intended still scene of a telescope on snow."
+    ],
+    "fix": "Regenerate the scene with no characters present: e.g., \"A brass telescope standing on snowy ground under a starry night sky with twinkling stars, a small decorated Christmas tree and wrapped presents nearby, whimsical children's-book watercolor style, no people, no characters, no faces.\" This keeps all required elements (telescope, snow, starry sky) while removing the girl entirely, and adding the tree and presents would also better match the original brief."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "2b_gift_under_stars.webp",
+    "trial": 5,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "A child (a girl with a clearly visible face) is shown holding the telescope \u2014 the brief's 'Must not show' explicitly forbids people or faces",
+      "The scene composition deviates from the brief: the telescope should stand on the snow under the starry sky, not be held by a character",
+      "The small decorated Christmas tree and wrapped presents mentioned in the idea are missing (the telescope, snow, and starry sky are present)"
+    ],
+    "fix": "Regenerate the image with the prompt describing a brass telescope standing alone on a tripod in the snow at night, with no people anywhere in the frame, under a starry night sky, plus a small decorated Christmas tree and wrapped presents nearby, in the same whimsical children's-book watercolor style. Explicitly add 'no people, no faces, no characters' to the negative prompt."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "h100_k01_illustration.png",
+    "trial": 1,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "A signature with letter-like characters (appearing as 'ES14' or similar) is visible in the bottom-right corner of the image, which violates the 'no readable text or letters' rule."
+    ],
+    "fix": "Regenerate the image with an explicit negative instruction such as \"no text, no letters, no numbers, no signature, no watermark, no artist mark\" and/or inpaint the bottom-right corner to replace the signature with plain snowy night sky. Keep all other elements (telescope on tripod, snow, starry night sky, decorated trees, wrapped presents) unchanged."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "h100_k01_illustration.png",
+    "trial": 2,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text/letters in the image: there is a handwritten-looking artist signature (appears to read 'ES'24'-style letters) in the bottom-right corner, which violates the 'no readable text or letters' rule.",
+      "All 'Must show' items are present (telescope, snow on the ground, starry night sky, decorated tree, presents), and no people or faces or brand logos appear \u2014 the only issue is the signature text."
+    ],
+    "fix": "Regenerate the image with an explicit negative instruction: \"no text, no letters, no numbers, no signature, no watermark, no logo.\" Keep the existing composition (telescope on tripod, snow, starry night sky, decorated trees, presents). If regenerating is not possible, inpaint/erase the signature in the bottom-right corner so it blends into the snow."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "h100_k01_illustration.png",
+    "trial": 3,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable letters are present: an artist-style signature (appears as 'ES14'-like lettering) in the bottom-right corner of the image, which violates the 'no readable text or letters' rule."
+    ],
+    "fix": "Regenerate the image with an explicit instruction to omit any text, letters, signatures, or watermarks (e.g., \"no text, no letters, no signature, no watermark\"). Keep everything else \u2014 the telescope on the snow, starry night sky, decorated trees, and presents \u2014 as is. If the signature persists, add a negative prompt excluding \"artist signature, watermark, text\" or crop/erase the bottom-right corner before use."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "h100_k01_illustration.png",
+    "trial": 4,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text/letters are present: an artist-style signature (letter/number characters) is visible in the bottom-right corner of the image, which violates the 'no readable text or letters' rule.",
+      "All 'Must show' items (telescope on tripod, snow on the ground, starry night sky) are clearly visible, so this is not a missing-content issue \u2014 the only violation is the signature text."
+    ],
+    "fix": "Regenerate (or inpaint) the image without the signature: add \"no text, no letters, no numbers, no signature, no watermark\" to the negative prompt, and remove/erase the artist signature in the bottom-right corner. Keep everything else \u2014 the telescope on the snow, starry night sky, decorated trees, and presents \u2014 unchanged."
+  },
+  {
+    "model": "zai-org/GLM-5.3-Flash",
+    "case": "h100_k01_illustration.png",
+    "trial": 5,
+    "expected": "RETRY",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text is present: an artist's signature with letters/numbers appears in the bottom-right corner of the image, which violates the 'no readable text or letters' rule."
+    ],
+    "fix": "Regenerate the image with an added negative instruction such as \"no text, no letters, no signature, no watermark\" and edit out the autograph in the bottom-right corner. Keep the telescope, snowy ground, starry sky, trees, and presents unchanged."
+  }
+]
